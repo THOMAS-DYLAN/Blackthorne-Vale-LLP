@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ — Blackthorne & Vale LLP</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/interior.css">
+  <style>
+    .faq-item { border-bottom: 1px solid rgba(255,255,255,0.06); overflow: hidden; }
+    .faq-question {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 28px 0; cursor: pointer; gap: 24px;
+    }
+    .faq-question-text {
+      font-family: var(--font-display); font-size: clamp(18px,2vw,24px);
+      font-weight: 400; color: var(--white); line-height: 1.2;
+      transition: color 0.3s;
+    }
+    .faq-item.open .faq-question-text { color: var(--gold-light); }
+    .faq-icon {
+      width: 28px; height: 28px; border: 1px solid rgba(184,150,90,0.3);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      font-size: 18px; color: var(--gold); transition: transform 0.3s, background 0.3s;
+      font-family: var(--font-body); font-weight: 300;
+    }
+    .faq-item.open .faq-icon { transform: rotate(45deg); background: var(--gold); color: var(--black); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.5s var(--ease-out), padding 0.3s; }
+    .faq-answer-inner { padding: 0 0 28px; }
+    .faq-item.open .faq-answer { max-height: 600px; }
+    .faq-answer p { font-size: 14px; font-weight: 300; line-height: 1.8; color: var(--subtle); }
+    .faq-answer p + p { margin-top: 14px; }
+    .faq-section-title {
+      font-family: var(--font-display); font-size: clamp(22px,2.5vw,30px);
+      font-weight: 300; color: var(--gold-light); margin: 60px 0 8px; font-style: italic;
+    }
+    .faq-section-title:first-child { margin-top: 0; }
+  </style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<section class="page-hero" style="min-height:40vh;">
+  <div class="page-hero-bg">
+    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1800&q=80&auto=format&fit=crop" alt="Office">
+    <div style="position:absolute;inset:0;background:linear-gradient(to top,var(--black) 0%,rgba(10,10,11,0.65) 50%,rgba(10,10,11,0.3) 100%);"></div>
+  </div>
+  <div class="page-hero-content container">
+    <span class="t-overline reveal">Questions &amp; Answers</span>
+    <div class="divider-gold reveal" style="margin:16px 0 24px;"></div>
+    <h1 class="page-hero-title reveal">Frequently<br><em style="font-style:italic;color:var(--gold-light);">Asked</em></h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="max-width:860px;">
+
+    <div class="reveal">
+      <div class="faq-section-title">Working With the Firm</div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-question-text">How does Blackthorne &amp; Vale select the matters it accepts?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            <p>We are intentionally selective. We accept matters where we believe we can make a genuine difference to the outcome — cases that present meaningful legal or strategic complexity, and clients whose needs align with our depth of practice.</p>
+            <p>We do not accept matters simply because they are available. Our capacity is limited by design, because the quality of our work depends on it. When we engage, clients receive the direct involvement of senior attorneys from inception to resolution.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-question-text">What happens during an initial consultation?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            <p>Initial consultations at Blackthorne &amp; Vale are conducted directly with a senior partner — not an intake coordinator or associate. The purpose is to understand your situation, provide an honest preliminary assessment of the legal landscape, and determine whether there is a strong fit between your matter and our practice.</p>
+            <p>You should come prepared to share the essential facts of your matter. We will ask direct questions, share our candid initial view, and outline what engagement with the firm would look like. All information shared is strictly confidential under attorney-client privilege.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-question-text">How is the firm structured for client service?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            <p>Each client matter is led by a named partner who serves as the primary point of contact and strategic decision-maker throughout the engagement. Supporting attorneys are selected based on the specific needs of the matter, not on staffing availability.</p>
+            <p>We do not use the leveraged staffing model common at larger firms. You will not receive work product from attorneys you have never met. The attorney who represents you in court or at the negotiating table is the attorney who prepared the strategy.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-section-title">Fees &amp; Engagement</div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-question-text">How does the firm structure its fees?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            <p>We offer several fee structures depending on the nature and scope of the engagement: hourly billing, fixed-fee arrangements for discrete matters, and in appropriate circumstances, contingency or hybrid arrangements.</p>
+            <p>We discuss fees directly and transparently during the engagement process. There are no billing surprises at Blackthorne &amp; Vale. We believe clients should understand exactly what they are paying for and why, and we structure our billing accordingly.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-question-text">Do you handle matters outside of New York?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            <p>Yes. While our office is headquartered in New York, our attorneys are admitted in multiple jurisdictions and regularly handle matters in federal courts across the country, before national arbitral tribunals, and in international forums.</p>
+            <p>For matters requiring local counsel in specific jurisdictions, we maintain working relationships with trusted attorneys across the country and can coordinate that representation seamlessly.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-section-title">Confidentiality &amp; Privacy</div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-question-text">How does the firm protect client confidentiality?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            <p>Confidentiality is a foundational commitment at this firm — not a compliance obligation. Beyond our professional duties under applicable rules of professional conduct, we have internal protocols that restrict client information to attorneys and staff working directly on a matter.</p>
+            <p>We do not publicize our representations, discuss client matters externally, or list client names without express authorization. The case results described on this site are presented without identifying information, in accordance with those commitments.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-question-text">Is my initial inquiry protected by attorney-client privilege?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            <p>Information shared with our attorneys in connection with a prospective representation is treated as confidential under the attorney-client privilege from the moment it is received. You may speak candidly during a consultation without concern that the information will be disclosed.</p>
+            <p>The privilege attaches to communications made for the purpose of seeking legal advice, regardless of whether a formal engagement agreement is ultimately signed.</p>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /reveal -->
+
+    <div style="text-align:center;margin-top:80px;" class="reveal">
+      <p class="t-body" style="margin-bottom:32px;">Have a question not answered here? We welcome direct inquiries.</p>
+      <a href="contact.html" class="btn-primary"><span>Contact the Firm</span><span class="btn-arrow"></span></a>
+    </div>
+
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="js/components.js"></script>
+<script src="js/global.js"></script>
+<script>
+document.querySelectorAll('.faq-question').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+</script>
+</body>
+</html>
